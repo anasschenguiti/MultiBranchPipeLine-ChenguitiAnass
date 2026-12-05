@@ -5,6 +5,6 @@ public class App {
 
     public static void main(String[] args) {
         App app = new App();
-        System.out.println("Hello Jenkins Pipeline ! 2 + 3 = " + app.add(2, 3));
+        System.out.println("Hello depuis la branche dev ! 2 + 3 = " + app.add(2, 3));
     }
 }
